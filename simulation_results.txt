@@ -1,0 +1,27 @@
+SIMULATION RESULTS SUMMARY
+==========================
+
+Metric               | Routine      | Model 4      | Change    
+--------------------------------------------------------------------------------
+Total Trips          |        14.00 |        14.00 | +0.00%
+Overflow Hours       |         0.00 |        10.00 | +0.00%
+Operation Hours      |       112.00 |        52.00 | -53.57%
+Total Distance       |       728.00 |       498.00 | -31.59%
+Total Fuel           |       364.00 |       249.00 | -31.59%
+Waste Collected      |      5013.20 |      4360.24 | -13.02%
+
+Model 4 Trip Log:
+  Hour 851: Collected 7 bins.
+  Hour 875: Collected 10 bins.
+  Hour 899: Collected 4 bins.
+  Hour 923: Collected 7 bins.
+  Hour 947: Collected 8 bins.
+  Hour 971: Collected 5 bins.
+  Hour 995: Collected 7 bins.
+  Hour 1019: Collected 8 bins.
+  Hour 1043: Collected 5 bins.
+  Hour 1067: Collected 2 bins.
+  Hour 1091: Collected 10 bins.
+  Hour 1115: Collected 12 bins.
+  Hour 1139: Collected 4 bins.
+  Hour 1163: Collected 1 bins.
